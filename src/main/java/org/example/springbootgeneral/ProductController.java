@@ -48,6 +48,7 @@ public class ProductController {
 
     @PutMapping("")
     public ResponseEntity<Product> updateProduct(@RequestBody Product product) {
+        // Codigo para update en RestController
         Optional<Product> productSelected = products.stream()
                 .filter(p -> p.getId().equals(product.getId()))
                 .findFirst();
